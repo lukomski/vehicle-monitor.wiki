@@ -9,3 +9,5 @@ https://github.com/GuiltyNeuron/ANPR/blob/master/README.md
 https://github.com/Garrydagr8/OPENCV-LICENSE-PLATE-RECOGNITION-SYSTEM
 
 https://github.com/inzapp/number-plate-recognizer
+
+https://github.com/GuiltyNeuron/ANPR
