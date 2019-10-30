@@ -11,3 +11,8 @@ https://github.com/Garrydagr8/OPENCV-LICENSE-PLATE-RECOGNITION-SYSTEM
 https://github.com/inzapp/number-plate-recognizer
 
 https://github.com/GuiltyNeuron/ANPR
+
+
+Przestestowałem że działa. Nie jakoś super, ale do przyjęcia:
+https://github.com/openalpr/openalpr
+Niestety nie używa yolo
