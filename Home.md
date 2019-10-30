@@ -7,3 +7,5 @@ https://www.analyticsvidhya.com/blog/2018/12/practical-guide-object-detection-yo
 https://github.com/GuiltyNeuron/ANPR/blob/master/README.md
 
 https://github.com/Garrydagr8/OPENCV-LICENSE-PLATE-RECOGNITION-SYSTEM
+
+https://github.com/inzapp/number-plate-recognizer
