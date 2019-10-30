@@ -5,3 +5,5 @@ https://www.arunponnusamy.com/yolo-object-detection-opencv-python.html
 https://www.analyticsvidhya.com/blog/2018/12/practical-guide-object-detection-yolo-framewor-python/
 
 https://github.com/GuiltyNeuron/ANPR/blob/master/README.md
+
+https://github.com/Garrydagr8/OPENCV-LICENSE-PLATE-RECOGNITION-SYSTEM
